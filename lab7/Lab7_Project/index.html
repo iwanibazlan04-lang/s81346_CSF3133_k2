@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iwani Nursofi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 3. SIDE NAVIGATION -->
+  <nav class="sidenav" aria-label="Main navigation">
+    <a href="#home" class="active">Home</a>
+    <a href="#login">Login</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#profile">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <main>
+    <!-- 1. TRANSPARENT IMAGE TEXT -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <p class="hello">Hi, I'm Iwani Nursofi</p>
+        <h1 class="image-text">Apps that fit in your pocket.</h1>
+        <p class="sub">2nd year Computer Science (Mobile Computing) student at Universiti Malaysia Terengganu. I love building mobile apps, soft interfaces and small useful systems.</p>
+        <a class="btn" href="#login">Enter my portfolio</a>
+      </div>
+    </section>
+
+    <!-- 2. FORM ON IMAGE -->
+    <section id="login" class="login-section">
+      <form id="loginForm" class="glass-form" novalidate>
+        <h2>Welcome back</h2>
+        <p class="hint">Log in to see the rest of my work.</p>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="At least 6 characters" autocomplete="current-password">
+        <button type="submit" class="btn">Log in</button>
+        <p id="formMsg" role="status"></p>
+      </form>
+    </section>
+
+    <!-- 4. AUTOMATIC SLIDESHOW -->
+    <section id="gallery" class="gallery">
+      <h2>My favourite idol</h2>
+      <p class="gallery-sub">Lee Jeno from NCT</p>
+      <div class="slideshow">
+        <figure class="slide show portrait" data-bg="g1"><img src="jeno1.jpg" alt="Lee Jeno of NCT in a black shirt"><figcaption>Lee Jeno &middot; black shirt look</figcaption></figure>
+        <figure class="slide portrait" data-bg="g2"><img src="jeno2.jpg" alt="Lee Jeno of NCT in a teal hoodie"><figcaption>Lee Jeno &middot; teal hoodie shoot</figcaption></figure>
+        <figure class="slide portrait" data-bg="g3"><img src="jeno3.jpg" alt="Lee Jeno of NCT in a fringe jacket"><figcaption>Lee Jeno &middot; fringe jacket look</figcaption></figure>
+        <button class="arrow prev" aria-label="Previous photo">&#8249;</button>
+        <button class="arrow next" aria-label="Next photo">&#8250;</button>
+        <div class="dots"><i class="dot active"></i><i class="dot"></i><i class="dot"></i></div>
+      </div>
+    </section>
+
+    <!-- 5. PROFILE CARD -->
+    <section id="profile" class="profile-section">
+      <article class="card">
+        <img src="avatar.svg" alt="Cute cartoon of Iwani">
+        <div class="card-body">
+          <h3>Iwani Nursofi</h3>
+          <p class="fullname">binti Mohamad Bazlan</p>
+          <p class="role">Computer Science (Mobile Computing) &middot; Year 2 &middot; UMT</p>
+          <p>I turn coursework into working things: mobile apps, web pages and databases. Fan of calm design and of NCT's Jeno.</p>
+          <div class="social">
+            <a href="https://github.com" aria-label="GitHub" target="_blank" rel="noopener">GH</a>
+            <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+            <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. PROGRESS BAR -->
+    <section id="skills" class="skills">
+      <h2>What I'm good at</h2>
+      <div class="skill"><label>HTML &amp; CSS <b>0%</b></label><div class="bar"><div class="fill" data-value="85"></div></div></div>
+      <div class="skill"><label>JavaScript <b>0%</b></label><div class="bar"><div class="fill" data-value="70"></div></div></div>
+      <div class="skill"><label>Mobile App Development <b>0%</b></label><div class="bar"><div class="fill" data-value="75"></div></div></div>
+      <div class="skill"><label>SQL &amp; Databases <b>0%</b></label><div class="bar"><div class="fill" data-value="70"></div></div></div>
+    </section>
+
+    <!-- 7. COLLAPSIBLE SECTION -->
+    <section id="faq" class="faq">
+      <h2>Questions people ask</h2>
+      <button class="collapsible" aria-expanded="false">What are you studying?</button>
+      <div class="content"><p>I'm in my 2nd year of a degree in Computer Science, majoring in Mobile Computing, at Universiti Malaysia Terengganu (UMT).</p></div>
+      <button class="collapsible" aria-expanded="false">Who is in your gallery?</button>
+      <div class="content"><p>My favourite idol, Lee Jeno from NCT. His photos make a good break from coding.</p></div>
+      <button class="collapsible" aria-expanded="false">What is this page for?</button>
+      <div class="content"><p>It is my Lab 7 project, practising HTML, external CSS and JavaScript interactions.</p></div>
+    </section>
+  </main>
+
+  <footer>Iwani Nursofi binti Mohamad Bazlan &middot; Lab 7 Project 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
