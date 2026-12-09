@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    Errors found in the original code (line numbers are from the given listing):
+    Error 1 (Line 8): .banner used position: static, so the absolute title was not placed on the image. Changed to position: relative.
+    Error 2 (Line 12): rgba(0, 0, 0, 0) made the title background fully transparent (also rgb() with 4 values is invalid). Changed to rgba(0, 0, 0, 0.5).
+    Error 3 (Line 39): getElementsByClassName("slides") did not match the class "slide". Changed to "slide".
+    Error 4 (Line 45): slides[slideIndex] was out of range on the last slide. Changed to slides[slideIndex - 1].
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) called the function immediately. Changed to setTimeout(showSlides, 3000).
+    Error 6 (Line 51): getElementById("Join") did not match id="join" (IDs are case-sensitive), so the button did nothing. Changed to "join".
+    Error 7 (Line 52): progress <= 100 allowed the bar to go past 100%. Changed to progress < 100.
+    Error 8 (Line 54): style.width = progress had no unit. Changed to progress + "%".
+    Error 9 (Line 58): querySelector("collapsible") was missing the dot, so the FAQ button was not found. Changed to ".collapsible".
+    Error 10 (Line 61): if (panel.style.display = "block") used assignment instead of comparison. Changed to ===.
+    -->
+
+    <!-- Part 2: fixed vertical side navigation -->
+    <nav class="sidenav" aria-label="Page sections">
+        <a href="#top">Banner</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#progress">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main class="main">
+        <!-- Banner with title placed on the image -->
+        <div class="banner" id="top">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </div>
+
+        <!-- Slideshow (runs automatically from lab7_ExerA.js) -->
+        <section id="gallery">
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Registration progress: bar, percentage text, Join and Reset buttons, full message -->
+        <section id="progress">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p id="percent">0%</p>
+            <p id="message" class="message"></p>
+            <button type="button" id="join">Join as Volunteer</button>
+            <button type="button" id="reset">Reset</button>
+        </section>
+
+        <!-- FAQ: each question opens and closes independently -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button type="button" class="collapsible">What should I bring?</button>
+            <div class="content"><p>Bring a reusable water bottle, sunscreen and a pair of gloves.</p></div>
+
+            <button type="button" class="collapsible">Will food be provided?</button>
+            <div class="content"><p>Yes, light refreshments will be served to all volunteers.</p></div>
+        </section>
+    </main>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
