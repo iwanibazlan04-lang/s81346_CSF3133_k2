@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    Error 1 (Line 8): .banner used position: static, so the absolutely positioned title was not placed on the image. Changed to position: relative.
+    Error 2 (Line 12): .banner-text background was solid rgb(0, 0, 0), not transparent. Changed to rgba(0, 0, 0, 0.5).
+    Error 3 (Line 39): getElementsByClassName("slides") used the wrong class name. Changed to "slide".
+    Error 4 (Line 45): slides[slideIndex] went out of range (index 3 is undefined). Changed to slides[slideIndex - 1].
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) called the function immediately instead of passing it. Changed to setTimeout(showSlides, 3000).
+    Error 6 (Line 51): getElementById("Join") has the wrong case; the id is "join". Changed to "join".
+    Error 7 (Line 52): progress <= 100 allowed the bar to go past 100%. Changed to progress < 100.
+    Error 8 (Line 54): style.width = progress had no unit. Changed to progress + "%".
+    Error 9 (Line 58): querySelector("collapsible") is missing the dot for a class selector. Changed to ".collapsible".
+    Error 10 (Line 61): if (panel.style.display = "block") used assignment (=) instead of comparison. Changed to ===.
+    -->
+
+    <!-- Part 2: fixed vertical side navigation with smooth-scroll links -->
+    <nav class="sidenav">
+        <a href="#top">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#progress">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="main">
+        <div class="banner" id="top">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </div>
+
+        <section id="gallery">
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <section id="progress">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <!-- Part 2: percentage text and status message -->
+            <p id="percent">0%</p>
+            <p id="message"></p>
+            <button id="join">Join as Volunteer</button>
+            <button id="reset">Reset</button>
+        </section>
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <button class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+            <button class="collapsible">When is the event?</button>
+            <div class="content"><p>Volunteer Day starts at 8:00 AM on the event date. Please arrive 15 minutes early.</p></div>
+            <button class="collapsible">What should I bring?</button>
+            <div class="content"><p>Bring a reusable water bottle, gloves and a hat. Other equipment is provided.</p></div>
+        </section>
+    </div>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
