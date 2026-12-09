@@ -1,0 +1,53 @@
+/* Page layout */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f4f6f8;
+}
+h2 { color: #1d4e89; }
+
+/* Form box */
+form {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    display: inline-block;
+}
+input[type="text"] {
+    margin: 6px 0 12px;
+    padding: 6px;
+    width: 220px;
+}
+
+/* Buttons, with hover effect */
+button {
+    background: #2a7fd4;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    margin: 4px 4px 4px 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover { background: #1b5a9c; }
+
+/* Result text */
+#result { font-weight: bold; }
+#checkedOn { font-size: 0.9em; color: #333; }
+
+/* Grade table: borders, padding, header background */
+table {
+    border-collapse: collapse;
+    margin-top: 12px;
+    background: #fff;
+}
+th, td {
+    border: 1px solid #444;
+    padding: 8px 18px;
+    text-align: center;
+}
+th {
+    background: #1d4e89;
+    color: #fff;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Grade Calculator</title>
+    <!-- Extension: link the stylesheet (Task 9) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Student Grade Calculator</h2>
+    <!-- Error 1 (grade.html, Line 9): onsubmit="checkMark()" ignored the return value, so the form
+         still submitted and reloaded the page. Fixed: onsubmit="return checkMark()" -->
+    <form name="gradeForm" onsubmit="return checkMark()">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br>
+        <label for="mark">Mark (0-100):</label>
+        <input type="text" id="mark" name="mark"><br>
+        <button type="submit">Check Grade</button>
+        <!-- Extension (Task 7): Random Mark button. type="button" so it does not submit the form -->
+        <button type="button" onclick="randomMark()">Random Mark</button>
+    </form>
+    <p id="result"></p>
+    <!-- Extension (Task 8): place where the date/time is shown -->
+    <p id="checkedOn"></p>
+    <!-- Error 2 (grade.html, Line 17): showtable() -> showTable() (JavaScript is case-sensitive) -->
+    <button onclick="showTable()">Show Grade Table</button>
+    <div id="tableContainer"></div>
+    <!-- Error 3 (grade.html, Line 19): src="grades.js" -> src="grade.js" (wrong file name) -->
+    <script src="grade.js"></script>
+</body>
+</html>
