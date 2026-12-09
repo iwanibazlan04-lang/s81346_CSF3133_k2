@@ -1,0 +1,88 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3a5f, #3b82a0);
+  color: #1b2733;
+}
+
+.quiz {
+  width: 92%;
+  max-width: 560px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+header {
+  background: #1e3a5f;
+  color: #fff;
+  padding: 20px 24px;
+  text-align: center;
+}
+header h1 { margin: 0 0 6px; font-size: 1.7rem; }
+header p { margin: 0; opacity: 0.85; }
+
+main { padding: 24px; }
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #3b82a0;
+  margin-bottom: 14px;
+}
+#timer.low { color: #d93a3a; }
+
+h2 { font-size: 1.25rem; margin: 0 0 16px; }
+
+#options { display: grid; gap: 10px; }
+
+.option {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 1rem;
+  border: 2px solid #cfdbe6;
+  border-radius: 8px;
+  background: #f5f9fc;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.option:hover:not(:disabled) { background: #e3eef7; border-color: #3b82a0; }
+.option:disabled { cursor: default; }
+.option.correct { background: #d9f2e0; border-color: #2e9e57; }
+.option.wrong { background: #fbdada; border-color: #d93a3a; }
+
+#feedback { min-height: 1.4em; margin: 14px 0; font-weight: bold; }
+#feedback.correct { color: #2e9e57; }
+#feedback.wrong { color: #d93a3a; }
+
+button#start-btn, button#next-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: #1e3a5f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button#start-btn:hover, button#next-btn:hover { background: #2b5283; }
+
+footer {
+  padding: 14px 24px;
+  background: #eef3f8;
+  text-align: center;
+  font-weight: bold;
+}
+footer p { margin: 0; }
+
+.hidden { display: none; }
