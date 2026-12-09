@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KampusFit Club Membership</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- ===== SIDE NAVIGATION (fixed on the left) ===== -->
+  <nav class="side-nav" aria-label="Main navigation">
+    <span class="nav-brand">KampusFit</span>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <main>
+    <!-- ===== BANNER WITH SEMI-TRANSPARENT TEXT OVERLAY ===== -->
+    <header class="banner" id="top">
+      <img src="labexerb.jpg" alt="Dark strength training hall with lifting platforms and racks">
+      <div class="overlay">
+        <h1>KampusFit</h1>
+        <p>Train hard. Study smart. Move together.</p>
+      </div>
+    </header>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="section">
+      <h2>About the Club</h2>
+      <p>KampusFit is the student fitness club built for people who want a stronger body
+         and a clearer mind. We run weekly strength sessions, early-morning cardio runs
+         and relaxed beginner workshops, so there is a place for every fitness level.</p>
+      <p>Membership is open to all students. Bring a water bottle and we will handle the rest.</p>
+    </section>
+
+    <!-- ===== COACH SECTION WITH PROFILE CARD ===== -->
+    <section id="coach" class="section">
+      <h2>Meet the Coach</h2>
+      <article class="profile-card">
+        <img src="labexerb1.jpg" alt="Coach Amir running on a treadmill at sunrise" class="profile-img">
+        <h3>Coach Amir Hakim</h3>
+        <p class="title">Head Coach &amp; Conditioning Specialist</p>
+        <p>Former varsity runner with eight years of coaching experience. Amir designs
+           programmes that build endurance without burning anyone out.</p>
+        <ul class="social">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+        <a class="btn" href="mailto:coach@kampusfit.example">Contact</a>
+      </article>
+    </section>
+
+    <!-- ===== JOIN SECTION: PROGRESS BAR + FORM ON IMAGE ===== -->
+    <section id="join" class="join">
+      <div class="join-inner">
+        <h2>Join KampusFit</h2>
+
+        <!-- Progress bar (updated by lab7_ExerB.js) -->
+        <div class="progress-wrap">
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <p class="progress-text" id="progressText" aria-live="polite">0% complete</p>
+        </div>
+
+        <!-- Sign-up form -->
+        <form id="signupForm" action="#" method="post">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="field">
+            <label for="activity">Preferred activity</label>
+            <select id="activity" name="activity" required>
+              <option value="">Choose one</option>
+              <option value="strength">Strength training</option>
+              <option value="cardio">Cardio</option>
+              <option value="beginner">Beginner workshop</option>
+            </select>
+          </div>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
